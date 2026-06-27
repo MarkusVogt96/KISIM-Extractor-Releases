@@ -1,0 +1,16 @@
+KISIM Extractor Proprietary License
+
+Copyright (c) 2026 Markus Vogt. All rights reserved.
+
+This software is provided only to authorized users. You may install and use the
+software only with explicit permission from the copyright holder.
+
+You may not copy, redistribute, sublicense, sell, rent, publish, reverse
+engineer, decompile, disassemble, modify, or create derivative works from this
+software except where mandatory applicable law explicitly allows it.
+
+The software is provided "as is", without warranty of any kind. The copyright
+holder is not liable for damages arising from use of the software.
+
+Third-party components included with this software remain governed by their
+respective licenses.
